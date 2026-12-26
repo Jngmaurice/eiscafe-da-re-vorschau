@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# Livegang: Disallow entfernen, dann gilt:
+# Sitemap: https://www.eiscafe-dare.de/sitemap.xml
